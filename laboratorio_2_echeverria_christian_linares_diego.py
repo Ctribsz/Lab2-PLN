@@ -1,13 +1,13 @@
 """
 CC3103 - Procesamiento de Lenguaje Natural
 Laboratorio 2: Motor de Busqueda Semantica
-Estudiante: Christian Echeverria
+Estudiantes: Christian Echeverria, Diego Linares
 
 Instalacion:
     pip install sentence-transformers numpy scikit-learn
 
 Ejecucion:
-    python laboratorio_2_echeverria_christian.py
+    python laboratorio_2_echeverria_christian_linares_diego.py
 """
 
 from __future__ import annotations
